@@ -1,0 +1,73 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ========================
+# Virtual Environment
+# ========================
+venv/
+.venv/
+env/
+ENV/
+
+# ========================
+# FastAPI / Uvicorn
+# ========================
+*.log
+logs/
+uvicorn.log
+
+# ========================
+# Environment variables
+# ========================
+.env
+.env.*
+!.env.example
+
+# ========================
+# Databases
+# ========================
+*.sqlite3
+*.db
+
+# ========================
+# Migrations (если Alembic)
+# ========================
+alembic/versions/*.pyc
+
+# ========================
+# Pytest / Coverage
+# ========================
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ========================
+# IDE / Editors
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Build / Distribution
+# ========================
+build/
+dist/
+*.egg-info/
+
+# ========================
+# Jupyter
+# ========================
+.ipynb_checkpoints/
