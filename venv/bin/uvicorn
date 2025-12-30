@@ -1,0 +1,7 @@
+#!/Users/aijamal/Backend_Abu/practicts_projects/fast_api/Projects_fast_api/fast_api_4_database/venv/bin/python
+import sys
+from uvicorn.main import main
+if __name__ == '__main__':
+    if sys.argv[0].endswith('.exe'):
+        sys.argv[0] = sys.argv[0][:-4]
+    sys.exit(main())
